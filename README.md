@@ -1,10 +1,12 @@
 # 雾城档案 · 办公室推理
 
-**[直接开始游戏 ↗](https://office-detective.pages.dev/)**　·　[备用入口](https://mengdie98.github.io/office-detective/)　·　[反馈问题](https://github.com/mengdie98/office-detective/issues)
+**[直接开始游戏 ↗](https://office-detective.pages.dev/)**　·　**[下载离线版 HTML](https://github.com/mengdie98/office-detective/releases/download/offline/office-detective.html)**　·　[备用入口](https://mengdie98.github.io/office-detective/)　·　[反馈问题](https://github.com/mengdie98/office-detective/issues)
 
 一份证词说案发现场附近有两名邪恶者。你该相信它吗？先看看证人是谁，再拿另一份证词交叉验证。每次调查都会消耗时间，误捕还会损失名声。
 
 这是《侦探杀：罪恶之城》办公室章节的非官方中文网页实现。手机和电脑均可直接游玩，无需注册或安装。游戏包含 81 个身份、0–10 级难度，每轮 7–9 关。仅包含办公室章节，具体规则和差异见游戏内手册。
+
+电脑上下载 office-detective.html 后，双击用浏览器打开即可离线游玩，无需部署。离线版与网页版不共享存档，移动或重命名文件可能影响读档。
 
 ## 第一次办案
 

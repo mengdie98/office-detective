@@ -1,6 +1,6 @@
 # 雾城档案 · 办公室推理
 
-**[直接开始游戏 ↗](https://mengdie98.github.io/office-detective/)**　·　[反馈问题](https://github.com/mengdie98/office-detective/issues)
+**[直接开始游戏 ↗](https://office-detective.pages.dev/)**　·　[备用入口](https://mengdie98.github.io/office-detective/)　·　[反馈问题](https://github.com/mengdie98/office-detective/issues)
 
 一份证词说案发现场附近有两名邪恶者。你该相信它吗？先看看证人是谁，再拿另一份证词交叉验证。每次调查都会消耗时间，误捕还会损失名声。
 
@@ -38,7 +38,7 @@ bun run build
 
 ## 部署
 
-本站由 [GitHub Actions](.github/workflows/pages.yml) 在推送到 `main` 后构建并发布到 GitHub Pages。游戏逻辑在浏览器内运行，无需后端或数据库。
+主站由 Cloudflare Pages 连接 main 分支自动发布，构建命令为 `npm run build`，输出目录为 `dist`。主站和备用站的浏览器存档相互独立。备用站由 [GitHub Actions](.github/workflows/pages.yml) 在推送到 `main` 后构建并发布到 GitHub Pages。游戏逻辑在浏览器内运行，无需后端或数据库。
 
 自行部署时，可直接把 `dist/` 的内容放入静态站点。若使用自己的 GitHub 仓库，在 **Settings → Pages → Source** 选择 **GitHub Actions**，然后在 **Actions → Build and publish** 手动运行工作流。资源使用相对路径，支持部署在子目录。
 
